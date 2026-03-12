@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\braya\\OneDrive\\Desktop\\Parcial_1_G2\\Parcial-01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2FD216-54B6-4CD8-BF5C-1663289F072A}|Parcial-01\\Parcial-01.csproj|c:\\users\\braya\\onedrive\\desktop\\parcial_1_g2\\parcial-01\\parcial-01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F2FD216-54B6-4CD8-BF5C-1663289F072A}|Parcial-01\\Parcial-01.csproj|solutionrelative:parcial-01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2FD216-54B6-4CD8-BF5C-1663289F072A}|Parcial-01\\Parcial-01.csproj|c:\\users\\braya\\onedrive\\desktop\\parcial_1_g2\\parcial-01\\parcial-01\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F2FD216-54B6-4CD8-BF5C-1663289F072A}|Parcial-01\\Parcial-01.csproj|solutionrelative:parcial-01\\carro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F2FD216-54B6-4CD8-BF5C-1663289F072A}|Parcial-01\\Parcial-01.csproj|c:\\users\\braya\\onedrive\\desktop\\parcial_1_g2\\parcial-01\\parcial-01\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F2FD216-54B6-4CD8-BF5C-1663289F072A}|Parcial-01\\Parcial-01.csproj|solutionrelative:parcial-01\\moto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Moto.cs",
+              "DocumentMoniker": "C:\\Users\\braya\\OneDrive\\Desktop\\Parcial_1_G2\\Parcial-01\\Parcial-01\\Moto.cs",
+              "RelativeDocumentMoniker": "Parcial-01\\Moto.cs",
+              "ToolTip": "C:\\Users\\braya\\OneDrive\\Desktop\\Parcial_1_G2\\Parcial-01\\Parcial-01\\Moto.cs",
+              "RelativeToolTip": "Parcial-01\\Moto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T15:58:46.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Carro.cs",
+              "DocumentMoniker": "C:\\Users\\braya\\OneDrive\\Desktop\\Parcial_1_G2\\Parcial-01\\Parcial-01\\Carro.cs",
+              "RelativeDocumentMoniker": "Parcial-01\\Carro.cs",
+              "ToolTip": "C:\\Users\\braya\\OneDrive\\Desktop\\Parcial_1_G2\\Parcial-01\\Parcial-01\\Carro.cs",
+              "RelativeToolTip": "Parcial-01\\Carro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T15:58:40.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\braya\\OneDrive\\Desktop\\Parcial_1_G2\\Parcial-01\\Parcial-01\\Program.cs",
+              "RelativeDocumentMoniker": "Parcial-01\\Program.cs",
+              "ToolTip": "C:\\Users\\braya\\OneDrive\\Desktop\\Parcial_1_G2\\Parcial-01\\Parcial-01\\Program.cs",
+              "RelativeToolTip": "Parcial-01\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswBEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T15:50:09.555Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
